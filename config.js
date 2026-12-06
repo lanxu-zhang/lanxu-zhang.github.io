@@ -1,3 +1,5 @@
-// Runtime configuration regenerated from environment variables by docker-entrypoint.sh at container startup.
-// Local development and deployments without the entrypoint use these empty defaults, leaving analytics disabled.
-window.__RUNTIME_CONFIG__ = window.__RUNTIME_CONFIG__ || {};
+// Runtime configuration for Lapis (static deployment)
+window.__RUNTIME_CONFIG__ = {
+  SUPABASE_URL: "https://ssxbypmkeumjgscgkpde.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_CnwU_hbYuwyKmJZOus5PgA_s4hJrEqw"
+};
