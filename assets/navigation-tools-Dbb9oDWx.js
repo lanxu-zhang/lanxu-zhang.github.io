@@ -1,0 +1,1 @@
+import{M as o,I as s,S as i}from"./settings-2-B7UGQaqy.js";import{I as a}from"./image-plus-BbyZL50H.js";import{V as m}from"./video-H2EPPEr8.js";import{F as n}from"./file-text-LjZbA9Nt.js";const c=[{slug:"canvas",icon:o},{slug:"image",icon:a},{slug:"video",icon:m},{slug:"prompts",icon:n},{slug:"assets",icon:s},{slug:"config",icon:i}];export{c as n};
